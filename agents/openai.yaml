@@ -1,0 +1,6 @@
+interface:
+  display_name: "MapGIS Desktop .NET"
+  short_description: "MapGIS 桌面端 .NET 二次开发助手"
+  default_prompt: "Use $mapgis-desktop-dnet to implement or debug a MapGIS Desktop .NET plugin or API workflow."
+policy:
+  allow_implicit_invocation: true
